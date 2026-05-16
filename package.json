@@ -10,7 +10,11 @@
   },
   "dependencies": {
     "@deemlol/next-icons": "^0.2.7",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
     "@heroui/react": "^3.0.4",
+    "@mui/icons-material": "^9.0.1",
+    "@mui/material": "^9.0.1",
     "@tailwindcss/vite": "^4.3.0",
     "autoprefixer": "^10.5.0",
     "next": "16.2.6",

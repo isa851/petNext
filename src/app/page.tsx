@@ -2,7 +2,7 @@ import { Banner, Brands, Arrivals, Selling, Type, Review } from "@/components/ho
 
 export default function Home() {
   return (
-    <div className="container">
+    <div>
       <Banner />
       <Brands />
       <Arrivals />
