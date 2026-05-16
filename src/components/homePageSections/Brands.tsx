@@ -1,3 +1,5 @@
+"use client";
+
 import Image from "next/image";
 import brand1 from "../../../public/images/Group(1).png";
 import brand2 from "../../../public/images/zara-logo-1 1.png";

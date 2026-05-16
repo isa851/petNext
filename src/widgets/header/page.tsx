@@ -1,3 +1,5 @@
+"use client";
+
 import Link from "next/link";
 import { User, ShoppingCart, Search,ChevronDown  } from "@deemlol/next-icons";
 

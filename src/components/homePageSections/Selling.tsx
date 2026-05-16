@@ -1,3 +1,5 @@
+"use client";
+
 import { StaticImageData } from "next/image";
 import product from '../../../public/images/product.png'
 import { Card } from '@/app/card/page'

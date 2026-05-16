@@ -1,3 +1,6 @@
+"use client";
+
+
 import banner from '../../../public/images/banner.jpg'
 import vector1 from '../../../public/images/Vector(1).png'
 import vector2 from '../../../public/images/Vector(2).png'
